@@ -1,1 +1,1 @@
-Welcome to the 2-semesterprojekt wiki!
+Welcome to the 2-semesterprojekt-Sensum-Udred wiki!
