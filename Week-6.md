@@ -1,12 +1,12 @@
 # Fredag
 
 **Lokation:** 
-Mødtes ved MMMI
+- Mødtes ved MMMI
 
 **Forberedelse:**
-Læs Sensum casen
+- Læs Sensum casen
 
 **Dagsorden:**
-Gruppekontrakt, møde med vejleder, forventninger
+- Gruppekontrakt, møde med vejleder, forventninger
 
 **Resume:**
