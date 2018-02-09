@@ -11,3 +11,4 @@
 - Husk at book lokaler til fredag næste uge
 
 **Resume:**
+- Første møde med Jan-Emil 
