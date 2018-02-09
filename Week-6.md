@@ -11,4 +11,6 @@
 - Husk at book lokaler til fredag næste uge
 
 **Resume:**
-- Første møde med Jan-Emil 
+- Dagsorden fuldført
+- Første møde med Jan-Emil
+- Dokumenter oprettet til resume, planlægning osv.
