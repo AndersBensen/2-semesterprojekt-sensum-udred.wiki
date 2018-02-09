@@ -8,5 +8,6 @@
 
 **Dagsorden:**
 - Gruppekontrakt, møde med vejleder, forventninger
+- Husk at book lokaler 
 
 **Resume:**
