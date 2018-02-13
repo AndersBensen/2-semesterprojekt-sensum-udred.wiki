@@ -12,27 +12,22 @@
 - Mere
 
 **Resume:**
-
-# Onsdag
-
-**Lokation:**  
-
-**Forberedelse:**
-
-
-**Dagsorden:**
-
-
-**Resume:**
+- Vi har brainstormet
+- Udviklet en projektidé
+- Sendt referat fra sidste møde og dagsorden til næste måde til vejleder 
 
 # Fredag
 
 **Lokation:** 
+- På U82A (måske) 
 
 **Forberedelse:**
-
-
+- Byg videre på projektidé 
+- Læs kapitlet i: https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf
+om sagsåbning s. 9-16. 
+ 
 **Dagsorden:**
-
+- Mødes med vejleder
+- Bygge videre på projektidé   
 
 **Resume:**
