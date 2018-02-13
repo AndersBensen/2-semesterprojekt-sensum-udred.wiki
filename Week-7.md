@@ -28,6 +28,6 @@ om sagsåbning s. 9-16.
  
 **Dagsorden:**
 - Mødes med vejleder
-- Bygge videre på projektidé   
+- Bygge videre på projektidé og evt. projektforslag   
 
 **Resume:**
