@@ -31,3 +31,4 @@ om sagsåbning s. 9-16.
 - Bygge videre på projektidé og evt. projektforslag   
 
 **Resume:**
+- Loc er duks 
