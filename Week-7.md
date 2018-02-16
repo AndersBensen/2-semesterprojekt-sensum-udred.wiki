@@ -32,3 +32,5 @@ om sagsåbning s. 9-16.
 
 **Resume:**
 - Loc er duks 
+- Vi fandt ud af at vi var gået for langt ind i inceptionsfasen
+- VI er gået tilbage til projektforslag og finpudset det
