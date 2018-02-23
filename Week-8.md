@@ -32,3 +32,6 @@ samt lavet Agendagen for følgende møde.
 - Andre ændringer såsom at forkorte vejlederkontrakten ned.
 
 **Resume:**
+Vi har gennemgået kommentarene af vores udkast til projektforslaget. 
+Der blev aftalt at vi manglede nogle sidste justeringer i projektetforslaget, heribland afgrænsning af problemstilling.
+Der er møde i Eiffel ved TEK 10:15, dog kan der være en opdatering af møde tidspunkt pga. virksomhedsmøde.
