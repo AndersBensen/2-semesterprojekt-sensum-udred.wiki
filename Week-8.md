@@ -21,11 +21,12 @@ samt lavet Agendagen for følgende møde.
 # Fredag
 
 **Lokation:** 
-
+Projektlokale
 **Forberedelse:**
-
+Gennemgang af kommentare til udkast af projektforslag. 
+Heriblandt problemformulering og vejlederkontrakt.
 
 **Dagsorden:**
-
-
+Sidste rettelser af projektforslaget, afgrænsning af problemformulering.
+Andre ændringer såsom at forkorte vejlederkontrakten ned.
 **Resume:**
