@@ -24,3 +24,4 @@
 - Lave spørsgmål til EG Team Online og diskutere dem med de andre grupper
 
 **Resume:**
+- Vi har deltaget i diskussion og udformet spørgsmål.
