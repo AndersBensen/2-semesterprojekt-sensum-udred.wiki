@@ -10,15 +10,22 @@
 - Forberede inceptionsfasen
 
 **Resume:**
+- Færddiggjort projektforslag med vejleders rettelser
+- Begyndt på inceptionsfasen
+- Lavet brugsmønstermodel
+- Planlagt fredags 
 
 # Fredag
 
 **Lokation:** 
+- Projektlokale 
 
 **Forberedelse:**
 - Peter tager kage med 
+- Forbered møde vejleder
 
 **Dagsorden:**
-
+- Møde med vejleder
+- Gennemgå rettelser fra vejleder
 
 **Resume:**
