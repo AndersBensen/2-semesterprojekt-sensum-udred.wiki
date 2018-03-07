@@ -16,7 +16,7 @@
 **Lokation:** 
 
 **Forberedelse:**
-
+- Peter tager kage med 
 
 **Dagsorden:**
 
