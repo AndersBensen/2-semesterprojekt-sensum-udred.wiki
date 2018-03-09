@@ -29,3 +29,6 @@
 - Gennemgå rettelser fra vejleder
 
 **Resume:**
+- Vi har haft møde med vejleder
+- Vi fik afvide at vi skulle rette en masse
+- Vi har delt opgaver ud som kan ses i vores inceptionsdokument på google drive
