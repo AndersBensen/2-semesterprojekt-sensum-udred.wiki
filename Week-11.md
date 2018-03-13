@@ -1,10 +1,15 @@
 # Tirsdag
 
 **Lokation:** 
-- SDU, sædvanlige sted
+- SDU, sædvanlige sted (Hjørnet af bygning 44.)
 
 **Forberedelse:**
 - Lav hver deres udkast til dele af inceptionsdokumentet
+Loc og Peter kiggede på domænemodel.
+Anders: brugsmønstermodeller og supplerende krav.
+Erik: Elaborsationfase. 
+Josef og Sigurd: Introduktion, fremgangsmåde, formål og målgruppe.
+
 
 **Dagsorden:**
 - Færddiggør Business case 
@@ -13,16 +18,16 @@
 
 **Resume:**
 - Sigurd var syg 
+- Kiggede på domænemodel og begyndte efterfølgende på businessmodel i form af Osterwalders forretningsmodel. 
 
 # Onsdag
 
 **Lokation:** 
 
+
 **Forberedelse:**
 
-
 **Dagsorden:**
-
 
 **Resume:**
 
