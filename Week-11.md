@@ -12,6 +12,7 @@
 - Send udkast af inceptionsdokument til vejleder
 
 **Resume:**
+- Sigurd var syg 
 
 # Onsdag
 
