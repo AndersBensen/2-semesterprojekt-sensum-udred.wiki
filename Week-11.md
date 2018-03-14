@@ -23,13 +23,17 @@ Josef og Sigurd: Introduktion, fremgangsmåde, formål og målgruppe.
 # Onsdag
 
 **Lokation:** 
-
+- SDU, sædvanlige sted (Hjørnet af bygning 44.)
 
 **Forberedelse:**
+- Læs inceptionsdokumentet.
 
 **Dagsorden:**
+- Kigge på de manglende krav til inceptionsdokumentet.
 
 **Resume:**
+- Josef tager kage med Fredag
+- Arbejdede videre på inceptionsdokumentet. (færdigjorde businessmodel, forretningsområde, brugsmønstermodel beskrivelse)
 
 # Fredag
 
