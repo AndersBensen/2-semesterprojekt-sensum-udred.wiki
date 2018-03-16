@@ -40,6 +40,7 @@ Josef og Sigurd: Introduktion, fremgangsmåde, formål og målgruppe.
 **Lokation:** 
 - SDU, sædvanlige sted (Hjørnet af bygning 44.)
 - Eiffel
+
 **Forberedelse:**
 - Have styr på dagsorden
 
