@@ -38,12 +38,15 @@ Josef og Sigurd: Introduktion, fremgangsmåde, formål og målgruppe.
 # Fredag
 
 **Lokation:** 
-
+- SDU, sædvanlige sted (Hjørnet af bygning 44.)
+- Eiffel
 **Forberedelse:**
-
+- Have styr på dagsorden
 
 **Dagsorden:**
-
+- Mødes kl 9
+- Have vejledermøde med Jan-Emil
+- Evt. rettelser efter vejledermødet
 
 **Resume:**
 
