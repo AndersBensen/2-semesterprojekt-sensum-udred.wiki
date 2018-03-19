@@ -50,4 +50,4 @@ Josef og Sigurd: Introduktion, fremgangsmåde, formål og målgruppe.
 - Evt. rettelser efter vejledermødet
 
 **Resume:**
-
+- Fik færdiggjort  
