@@ -12,4 +12,4 @@
 **Resume:**
 - Vi fik reviewet vores inceptionsdokument, det blev godkendt med visse ændringer 
 - Vi sendte referatet af reviewet til vejleder
-- Vi ændrede vores inceptionsdokument og afleverede det igen 
+- Vi har ændret vores inceptionsdokument ud fra noget af det feedback vi fik 
