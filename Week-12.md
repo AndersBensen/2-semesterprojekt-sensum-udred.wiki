@@ -10,3 +10,6 @@
 - Vi skal reviewe andres inceptionsdokument, og have vores eget reviwet
 
 **Resume:**
+- Vi fik reviewet vores inceptionsdokument, det blev godkendt med visse ændringer 
+- Vi sendte referatet af reviewet til vejleder
+- Vi ændrede vores inceptionsdokument og afleverede det igen 
