@@ -23,6 +23,7 @@
 
 **Dagsorden:**
 - Hav møde med vejleder
+- Aflever endelige inceptionsdokument 
 
 
 **Resume:**
