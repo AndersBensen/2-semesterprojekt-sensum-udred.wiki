@@ -16,11 +16,13 @@
 # Fredag
 
 **Lokation:** 
+- Kl. 8 ved projektrum
 
 **Forberedelse:**
-
+- Læs scrumguide
 
 **Dagsorden:**
+- Hav møde med vejleder
 
 
 **Resume:**
