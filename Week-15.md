@@ -1,18 +1,20 @@
-# Onsdag
+# Tirsdag
 
 **Lokation:** 
+- Projektlokale 
 
 **Forberedelse:**
-
+- Læs alt relevant til første iteration 
 
 **Dagsorden:**
-
+- Påbegyndelse af første iteration 
 
 **Resume:**
 
 # Fredag
 
 **Lokation:** 
+
 
 **Forberedelse:**
 
