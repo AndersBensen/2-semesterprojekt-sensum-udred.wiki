@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:** 
-- Projektlokale 
+- Projektlokale kl. 08:00
 
 **Forberedelse:**
 - Læs alt relevant til første iteration 
