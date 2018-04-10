@@ -15,12 +15,12 @@
 # Fredag
 
 **Lokation:** 
-
+- Projektlokale kl. 09.00
 
 **Forberedelse:**
-
+- Tænk over evt. spørgsmål til EG Team Online
 
 **Dagsorden:**
-
+- Lave spørgsmål til EG Team Online samt arbejde videre på brugsmønstrene
 
 **Resume:**
