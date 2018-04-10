@@ -10,6 +10,7 @@
 - Påbegyndelse af første iteration 
 
 **Resume:**
+- Påbegyndte første iteration af eloborationsfasen, planlagde tidsfordeling af opgaver og oprettede dokumenter til dokumentation.
 
 # Fredag
 
