@@ -22,7 +22,7 @@
 - Projektlokale 9:00
 
 **Forberedelse:**
-- Dagsorden til Jan-Emil.
+- Dagsorden til vejledermøde.
 
 **Dagsorden:**
 
