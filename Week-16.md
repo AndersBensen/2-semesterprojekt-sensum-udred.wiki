@@ -8,17 +8,21 @@
 - Peter er scrummaster 
 
 **Dagsorden:**
-- Arbejd videre med brugsmønstre
+- Arbejd videre med brugsmønsterrealiseringen
+- implementere kode
 
 
 **Resume:**
+- Fi fik arbejdet effektivt, og nåede at implementere kode-skelettet. 
+- Vi har arbejdet med Github, og fået bedre styr på branches, pull-requests etc.
 
 # Fredag
 
 **Lokation:** 
+- Projektlokale 9:00
 
 **Forberedelse:**
-
+- Dagsorden til Jan-Emil.
 
 **Dagsorden:**
 
