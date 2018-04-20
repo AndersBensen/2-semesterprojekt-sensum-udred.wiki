@@ -25,6 +25,9 @@
 - Dagsorden til vejledermøde.
 
 **Dagsorden:**
-
+- Fortsætte med SCRUM
+- ændre mht. vejledermøde
 
 **Resume:**
+- Vi har ændret designklassediagrammet (navne, struktur)
+- Kodet
