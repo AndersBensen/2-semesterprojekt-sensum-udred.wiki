@@ -1,6 +1,7 @@
 # Tirsdag
 
 **Lokation:** 
+Mødes efter OL i projektlolake ca. kl. 14
 
 **Forberedelse:**
 
