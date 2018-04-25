@@ -5,6 +5,7 @@ Mødes efter OL i projektlolake ca. kl. 14
 
 **Forberedelse:**
 Læs pull requests på Git
+Læs første udkast af rapport
 
 **Dagsorden:**
 - Færdiggør kode i sprint 1
@@ -44,6 +45,6 @@ Læs pull requests på Git
 
 
 **Dagsorden:**
-
+- Aflevering af første iteration kl. 16!
 
 **Resume:**
