@@ -4,10 +4,10 @@
 Mødes efter OL i projektlolake ca. kl. 14
 
 **Forberedelse:**
-
+Læs pull requests på Git
 
 **Dagsorden:**
-
+- Færdiggør kode i sprint 1
 
 **Resume:**
 
