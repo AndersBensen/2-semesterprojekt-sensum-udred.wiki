@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:** 
-Mødes efter OL i projektlolake ca. kl. 14
+Mødes efter OL i projektlokale ca. kl. 14
 
 **Forberedelse:**
 Læs pull requests på Git
