@@ -30,4 +30,5 @@
 
 **Resume:**
 - Vi har ændret designklassediagrammet (navne, struktur)
+- Loc er scrumMaster i næste uge
 - Kodet
