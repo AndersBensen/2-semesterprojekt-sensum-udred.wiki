@@ -23,6 +23,9 @@
 - Læs pull request på git
 
 **Dagsorden:**
-
+- Arbejd videre med første sprint
+- Arbejde videre med implementeringen 
 
 **Resume:**
+- Vi har næsten fået færdiggjort implementeringen for logikken af systemet
+- Vi fik implementeret nogle flere metoder og opdateret klassediagrammet.
