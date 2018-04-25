@@ -1,4 +1,4 @@
-# Onsdag
+# Tirsdag
 
 **Lokation:** 
 
@@ -10,7 +10,7 @@
 
 **Resume:**
 
-# Fredag
+# Onsdag
 
 **Lokation:** 
 
