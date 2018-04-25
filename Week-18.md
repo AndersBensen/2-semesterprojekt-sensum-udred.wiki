@@ -8,6 +8,7 @@ Læs pull requests på Git
 
 **Dagsorden:**
 - Færdiggør kode i sprint 1
+- Påbegynd første udkast af projektrapport
 
 **Resume:**
 
