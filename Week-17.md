@@ -27,5 +27,6 @@
 - Arbejde videre med implementeringen 
 
 **Resume:**
+- Josef er scrummaster i næste uge (uge 18) 
 - Vi har næsten fået færdiggjort implementeringen for logikken af systemet
 - Vi fik implementeret nogle flere metoder og opdateret klassediagrammet.
