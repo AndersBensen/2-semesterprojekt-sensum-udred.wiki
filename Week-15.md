@@ -24,4 +24,5 @@
 - Lave spørgsmål til EG Team Online samt arbejde videre på brugsmønstrene
 
 **Resume:**
+- Peter er scrummaster i næste uge (week 16) 
 - Første del af dagen gik med at udarbejde spørgsmål til virksomhedsmødet. Derefter gik vi i gang med at lave scrum backlog og færdiggjorde vores brugsmønstre til systemet.
