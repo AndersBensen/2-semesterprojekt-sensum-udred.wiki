@@ -30,5 +30,5 @@
 
 **Resume:**
 - Vi har ændret designklassediagrammet (navne, struktur)
-- Josef er scrumMaster i næste uge
+- Loc er scrumMaster i næste uge
 - Kodet
