@@ -66,3 +66,6 @@ Læs første udkast af rapport
 - Aflevering af første iteration kl. 16!
 
 **Resume:**
+- Projektseminar - Done!
+- Aflevering - Done!
+- Næste iteration#2 - fucking begyndt!
