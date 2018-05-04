@@ -48,7 +48,7 @@ Læs første udkast af rapport
 - Forbered fremlæggelse til projektseminar imorgen 
 
 **Resume:**
-- Udvalgte punkter i rapport næsten færdig
+- Udvalgte punkter i rapport stort set færdig
 
 # Fredag
 
@@ -62,6 +62,7 @@ Læs første udkast af rapport
 
 **Dagsorden:**
 - Projektseminar kl. 9.00
+- Færdiggørelse af 1. udkast af rapport
 - Aflevering af første iteration kl. 16!
 
 **Resume:**
