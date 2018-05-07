@@ -69,3 +69,4 @@ Læs første udkast af rapport
 - Projektseminar - Done!
 - Aflevering - Done!
 - Næste iteration#2 - fucking begyndt!
+- Loc er scrum master i næste uge
