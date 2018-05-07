@@ -10,6 +10,9 @@
 - Fordele arbejdsopgaver for næste iteration
 
 **Resume:**
+- Sigurd og Anders starter på database opsætning
+- Peter og Loc starter på GUI Design
+- Josef og Erik starter på domæne (log ind) 
 
 # Tirsdag
 
