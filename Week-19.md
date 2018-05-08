@@ -17,11 +17,12 @@
 # Tirsdag
 
 **Lokation:** 
-
+Projektlokale i bygning 44
 **Forberedelse:**
-
+Ingen forberedelse.
 
 **Dagsorden:**
-
+Starte næste iteration og arbejde i grupperne.
 
 **Resume:**
+Der blev arbejdet i grupperne, fordelt ud på GUI, Database og login
