@@ -2,10 +2,13 @@
 
 **Lokation:** 
 - Projektlokale i bygning 44
+
 **Forberedelse:**
 - Læse referat fra sidste vejledermøde
+
 **Dagsorden:**
 - Arbejde videre i projekt
+
 **Resume:**
 
 # Tirsdag
