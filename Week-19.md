@@ -18,6 +18,7 @@
 
 **Lokation:** 
 Projektlokale i bygning 44
+
 **Forberedelse:**
 Ingen forberedelse.
 
@@ -31,6 +32,7 @@ Der blev arbejdet i grupperne, fordelt ud på GUI, Database og login
 
 **Lokation:** 
 Projektlokale i bygning 44
+
 **Forberedelse:**
 Ingen forberedelse.
 
@@ -38,5 +40,5 @@ Ingen forberedelse.
 Vejledermøde med Jan Emil
 
 **Resume:**
-Vejledermøde - Done!
-Mødereferat - Done!
+- Vejledermøde - Done!
+- Mødereferat - Done!
