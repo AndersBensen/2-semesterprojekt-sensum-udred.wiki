@@ -10,6 +10,9 @@
 - Arbejde videre med projekt
 
 **Resume:**
+- Arbejdet videre med projekt, næsten færidge med DB opæstning og begyndt på DP implementering
+- Timed log out er programmeret
+- GUI design er næsten færdigt 
 
 # Tirsdag
 
