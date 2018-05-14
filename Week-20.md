@@ -7,25 +7,27 @@
 - Læse referat fra sidste vejledermøde
 
 **Dagsorden:**
-- Arbejde videre i projekt
+- Arbejde videre med projekt
 
 **Resume:**
 
 # Tirsdag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
 
 
 **Dagsorden:**
-
+- Sende dagsorden til vejleder
 
 **Resume:**
 
 # Onsdag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
 
@@ -38,6 +40,7 @@
 # Torsdag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
 
@@ -50,11 +53,12 @@
 # Fredag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
 
 
 **Dagsorden:**
-
+- Vejledermøde med Jan Emil
 
 **Resume:**
