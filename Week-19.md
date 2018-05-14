@@ -26,3 +26,17 @@ Starte næste iteration og arbejde i grupperne.
 
 **Resume:**
 Der blev arbejdet i grupperne, fordelt ud på GUI, Database og login
+
+# Freda
+
+**Lokation:** 
+Projektlokale i bygning 44
+**Forberedelse:**
+Ingen forberedelse.
+
+**Dagsorden:**
+Vejledermøde med Jan Emil
+
+**Resume:**
+Vejledermøde - Done!
+Mødereferat - Done!
