@@ -42,3 +42,4 @@ Vejledermøde med Jan Emil
 **Resume:**
 - Vejledermøde - Done!
 - Mødereferat - Done!
+- Erik er scrummaster 
