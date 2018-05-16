@@ -20,12 +20,15 @@
 - Projektlokale i bygning 44
 
 **Forberedelse:**
-
+- Ingen
 
 **Dagsorden:**
 - Sende dagsorden til vejleder
+- Arbejde videre med projekt
 
 **Resume:**
+- Der er blevet arbejdet med GUI design og Database
+- Der er også skrevet på rapporten
 
 # Onsdag
 
@@ -33,12 +36,14 @@
 - Projektlokale i bygning 44
 
 **Forberedelse:**
-
+- Ingen
 
 **Dagsorden:**
-
+- Arbejde videre med projekt
 
 **Resume:**
+- Databasen er lavet så godt som færdig
+- GUI er blevet designet næsten færdig og implementationen er godt igang
 
 # Torsdag
 
@@ -46,12 +51,13 @@
 - Projektlokale i bygning 44
 
 **Forberedelse:**
-
+- Ingen
 
 **Dagsorden:**
-
+- Arbejde videre med projekt
 
 **Resume:**
+
 
 # Fredag
 
