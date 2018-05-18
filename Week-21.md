@@ -9,6 +9,7 @@
 **Dagsorden:**
 - Færdiggør kode fuldstændig og få testet færdig
 - DB: HUSK at gøre DeleteEmployee i GUI mulig igen (evt. slet alle logs med samme ID som employee samme tid som du sletter employee) 
+
 **Resume:**
 
 # Onsdag
