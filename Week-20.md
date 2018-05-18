@@ -75,3 +75,4 @@
 - Vejledermøde + referat - done!
 - Implementering næsten done!
 - Rapportskrivning igang!
+- Anders er scrummaster i næste uge (uge 21)
