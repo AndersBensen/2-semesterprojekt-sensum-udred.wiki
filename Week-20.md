@@ -57,7 +57,8 @@
 - Arbejde videre med projekt
 
 **Resume:**
-
+- Videre med GUI og database
+- Videre med rapportskrivning
 
 # Fredag
 
@@ -71,3 +72,6 @@
 - Vejledermøde med Jan Emil
 
 **Resume:**
+- Vejledermøde + referat - done!
+- Implementering næsten done!
+- Rapportskrivning igang!
