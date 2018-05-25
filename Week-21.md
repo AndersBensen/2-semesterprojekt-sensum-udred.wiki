@@ -27,27 +27,36 @@
 - Nå langt med rapport 💯 
 
 **Resume:**
-
+- Javadoc blev færdigt
+- Mere rapport
 # Torsdag
 
 **Lokation:** 
+- Sigurd kl 08:00
 
 **Forberedelse:**
-
+- Læs rapport
 
 **Dagsorden:**
-
+- Test system
+- Skriv rapport
 
 **Resume:**
+- System blev færdigttestet
+- Rapport næsten færdig 
 
 # Fredag
 
 **Lokation:** 
+- Uni kl 08:00
 
 **Forberedelse:**
-
+- Læs rapport 
 
 **Dagsorden:**
-
+- Færdiggør alt
 
 **Resume:**
+- Alt er færdigt
+- Møde med vejleder gik godt
+- Sprint afsluttet 
